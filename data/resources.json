@@ -747,6 +747,19 @@
     "checked": "2026-11-21"
   },
   {
+    "name": "IconKing",
+    "url": "https://www.iconking.net/ai/lottie-animation-generator",
+    "section": "Lottie and vector animation",
+    "description": "AI generator for editable Lottie animations with layers and keyframes",
+    "pricing": "Freemium",
+    "licence": null,
+    "tags": [
+      "lottie",
+      "ai"
+    ],
+    "checked": "2026-12-23"
+  },
+  {
     "name": "Jitter",
     "url": "https://jitter.video",
     "section": "Lottie and vector animation",
