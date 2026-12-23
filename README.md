@@ -100,6 +100,7 @@ Tools and players for vector animation that ships to apps and sites, plus free 2
 - [Cavalry](https://cavalry.studio/) - Procedural 2D motion design app, free for individuals and paid for enterprise. Freemium.
 - [dotLottie](https://dotlottie.io) - Compact file format for Lottie, with a fast cross-platform player. Open source (MIT).
 - [Glaxnimate](https://glaxnimate.org) - Free desktop app for 2D vector animation with Lottie export. Open source (GPL-3.0-or-later).
+- [IconKing](https://www.iconking.net/ai/lottie-animation-generator) - AI generator for editable Lottie animations with layers and keyframes. Freemium.
 - [Jitter](https://jitter.video) - Simple browser tool for motion graphics, export to video, GIF or Lottie. Freemium.
 - [Keyshape](https://www.keyshapeapp.com) - Mac and Windows app for SVG animation with a one-time price. Paid.
 - [Lordicon](https://lordicon.com) - Animated icons with a free tier and an editor. Freemium.
